@@ -22,3 +22,20 @@ J'ai ajouté la fonction racine du carrée et valeur absolue(pour des valeurs en
 
 #6eme modification :
 Enfin, j'ai ajouté une fonction permettant de vérifier le résultat du développement de 2 identités remarquables pour des valeurs choisies par l'utilisateur. 
+
+#fonctionnement du programme# 
+Les fonctions permettent de vérifier ou d'effectuer des opérations en fonction des données que vous entrez lorsque vous appelez la fonction.
+
+#Liste des fonctions disponibles :
+-affiche_une_table
+-VCube
+-VBoule
+-VCylindre
+-VPR
+-perimetre_aire_rectangle
+-perimetre_aire_disque
+-calcul_est_exacte
+-test_m
+-valeur_absolue
+-racine_du_carre
+-test_egalite
