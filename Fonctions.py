@@ -71,3 +71,23 @@ def test_m(a,b,lang):
             print("Well done")
         else:
             print("It is not the correct answer")
+
+
+### racine et valeur absolue ###
+def valeur_absolue(x):
+    if x >= 0:
+        va = x
+    else :
+        va = x*(-1)
+    return va
+
+def racine_du_carre(x):
+    rdc = sqrt(x**2)
+    return rdc
+
+#les résultats sont les mêmes donc on peut dire :
+for i in range(-100,101):
+    e = racine_du_carre(i)
+    f = valeur_absolue(i)
+    print("{0},{1}".format(e, f))
+print("Ces deux fonctions sont expérimentalement égales")
