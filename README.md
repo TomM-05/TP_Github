@@ -13,3 +13,6 @@ Ensuite, j'ai ajouté des fonctions permettant de calculer les volumes des diff�
 
 #3eme modification du projet :
 J'ai importé la bibliothèque math et implémenté des fonctions pour calculer les périmètres et les aires des figures.
+
+#4eme modification :
+Une fonction permettant de vérifier le résultat d'un produit a été implémenté. Il y a aussi une option pour choisir entre le français et l'anglais.

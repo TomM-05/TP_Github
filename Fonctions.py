@@ -48,3 +48,26 @@ for rayon in range(0,30):
     p,aire = perimetre_aire_disque(rayona)
     if p < aire:
         print("Pour un rayon {0}, l'aire est supérieur au périmètre".format(rayona))
+
+### Permet de vérifier si un produit est bon ###        
+def calcul_est_exacte(a,b,reponse):
+    if reponse == a*b:
+        return True
+    else:
+        return False
+    return calcul_est_exacte
+
+#Vérification du produit en fonction de la langue
+def test_m(a,b,lang):
+    if lang == "français":
+        c = int(input("Quelle est le produit {0} et {1} ? ".format(a,b)))
+        if c == a*b:
+            print("Bien joué")
+        else:
+            print("Ce n'est pas la bonne réponse")
+    elif lang == "anglais":
+        c = int(input("What is the result of multiplying {0} and {1}".format(a,b)))
+        if c == a*b:
+            print("Well done")
+        else:
+            print("It is not the correct answer")
