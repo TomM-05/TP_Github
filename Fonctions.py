@@ -91,3 +91,31 @@ for i in range(-100,101):
     f = valeur_absolue(i)
     print("{0},{1}".format(e, f))
 print("Ces deux fonctions sont expérimentalement égales")
+
+
+### Fonction vérifiant/démontrant les identités remarquables ###
+
+#Pour une indentité de degré 2
+def F1(a,b):
+    g = (a+b)**2
+    return g
+
+def F2(a,b):
+    h = a**2+2*a*b+b**2
+    return h
+
+for j in range(-100,101):
+    for i in range(-100,101):
+        k = F1(j,i)
+        l = F2(j,i)
+    if l == k:
+    print("Ces deux fonctions sont expérimentalement égales")
+
+#Pour une identité de degré 3
+def test_egalite(a,b):
+    g = (a-b)**3 
+    h = a**3-3*a**2*b+3*a*b**2-b**3
+    if g == h:
+        print("L'égalité est vraie")
+    else:
+        print("L'égalité est fausse")
