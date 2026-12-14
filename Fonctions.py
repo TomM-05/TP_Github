@@ -1,3 +1,5 @@
+from math import *
+
 ### Tables de multiplacations ###
 
 #   Table de 7
@@ -11,7 +13,6 @@ def affiche_une_table(u):
         print("{0} x {1} = {2}".format(i, u, i*u))
 
 ### Calcul des volumes ###    
-
 def VCube(cote):
     v= cote**3
     print(v)
@@ -28,3 +29,22 @@ def VCylindre(rayon,hauteur):
 def VPR(longueur,hauteur,largeur):
     v = longueur*hauteur*largeur
     print("Le volume du parallépide rectangle est",v)
+    
+    
+###  Calcul périmètres et aires ###
+def perimetre_aire_rectangle(a,b):
+    P = 2*a + 2*b
+    Aire = a*b
+    print("Le périmètre du rectangle est {0} et son aire est {1}".format(P, Aire))
+
+def perimetre_aire_disque(r):
+    p = pi * r * 2
+    aire = pi*r**2
+    print("Le périmètre du disque est {0} et son aire est {1}".format(p, aire))
+    return p,aire
+    
+for rayon in range(0,30):
+    rayona = (rayon/10)    
+    p,aire = perimetre_aire_disque(rayona)
+    if p < aire:
+        print("Pour un rayon {0}, l'aire est supérieur au périmètre".format(rayona))

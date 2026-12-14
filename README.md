@@ -1,3 +1,5 @@
+Tom Malivoire, 2A Groupe C
+
 Ce projet à pour but de créer en python, des fonctions permettant de réaliser des opérations mathématiques ou les vérifier.
 
 Par exemple : 
@@ -9,3 +11,5 @@ Dans un premier temps, j'ai codé une "affiche_une_table(u)" permettant de donne
 #2eme modification pour le developpement.
 Ensuite, j'ai ajouté des fonctions permettant de calculer les volumes des différentes formes géométriques de base. (En prenant en paramètre d'entrée le rayon, le côté, le rayon...)
 
+#3eme modification du projet :
+J'ai importé la bibliothèque math et implémenté des fonctions pour calculer les périmètres et les aires des figures.
