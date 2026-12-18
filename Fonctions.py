@@ -109,7 +109,7 @@ for j in range(-100,101):
         k = F1(j,i)
         l = F2(j,i)
     if l == k:
-    print("Ces deux fonctions sont expérimentalement égales")
+        print("Ces deux fonctions sont expérimentalement égales")
 
 #Pour une identité de degré 3
 def test_egalite(a,b):
